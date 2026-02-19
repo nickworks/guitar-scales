@@ -1,12 +1,12 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")] // hide console window on Windows in release
 
-mod scales;
 mod fretboard;
 mod instruments;
+mod scales;
 use crate::fretboard::FretboardApp;
 
 #[cfg(not(target_arch = "wasm32"))]
-fn main(){
+fn main() {
     let _result = eframe::run_native(
         "guitar-scales",
         eframe::NativeOptions::default(),

@@ -49,3 +49,8 @@ The following should build a WASM release in the `./dist` folder.
 ```
 trunk build --release --public-url .
 ```
+
+### Roadmap & Ideas
+
+ * Create a chord renderer
+
